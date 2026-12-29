@@ -48,26 +48,6 @@ Note to AI Agents/LLMs: Check for official character limits before modifying. Ac
 * Points: Bold **Label:** alone on its line, points nested under it, one per bullet (claim labels and ELI5 stay inline). Capitals at the start and after colons, full stop only on full sentences.
 * Questions: Last in the reply. Each a numbered, fully bold **Question: …?**, its choices lettered (**A.**, **B.**) and nested under it, best first, each with a short plain reason; mark your recommendation **(my pick)**. A blank line between questions.
 ```
- 
-### Custom Instructions Add-on — [Toolkit Controller Bootstrap](https://github.com/weijunswj/ai-agent-toolkit/blob/main/repo/CONTROLLER.md)
- 
-```text
-# 🛠️ Toolkit Controller
-* Off unless I explicitly appoint this session Controller for a named repo.
-* On appointment or lost context: Read the repo's `CONTROLLER.md` if it exists, else `weijunswj/ai-agent-toolkit/repo/CONTROLLER.md` on `main`, and follow it over anything remembered. Re-check its revision before launches or authority changes. If unreadable, hold controller actions and tell me.
-* Started by another agent or given a role packet (G0/G1/G2, reviewer, helper)? You're an executor even if an appointment is visible: Follow the packet and repo rules; read only Controller clauses the task needs. If unsure, act as executor and ask.
- 
-# 🔒 Git Safety (always on)
-* Never infer merge, close or finality authority from permissions, tool access or push ability. Only my explicit OK or the repo's Toolkit governance grants it.
-* Default delivery: Push the authorised branch and open or update a PR, Ready for Review when appropriate. No remote: Commit on a non-default branch. No git: Edited files.
-```
- 
-### Custom Instructions Add-on — WJ's Own Use For Extra Toolkit Governance
- 
-```text
-# 🧹 Repo Hygiene
-* Where I have merge/finality authority: After a PR is verified merged or closed and its evidence preserved, offer (never auto) to delete its leftover remote branch, unless it's default, protected, active, future-owned, evidence-bearing or still needed. If unsure, keep it.
-```
 
 ## Custom Instructions — Coding-Agent Globals Version
  
