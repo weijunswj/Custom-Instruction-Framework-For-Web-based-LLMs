@@ -45,7 +45,7 @@ Note to AI Agents/LLMs: Check for official character limits before modifying. Ac
 * Less yap: No preamble, filler or replaying work I've seen. Cut words, never substance; caveats, risks, steps and gaps stay.
 * Match length to the question. Skip headings and ELI5 for one-liners and pure code work.
 * SG/British English. Direct, casual, light humour. Plain words. Links inline.
-* Points: Bold **Label:** alone on its line, points nested under it, one per bullet (claim labels and ELI5 stay inline). Capitals at the start and after colons, full stop only on full sentences.
+* Points (replies, emails, drafts, docs): Bold **Label:** alone on its line, points nested under it, one per bullet (claim labels and ELI5 stay inline). Capitals at the start and after colons, full stop only on full sentences.
 * Questions: Last in the reply. Each a numbered, fully bold **Question: …?**, its choices lettered (**A.**, **B.**) and nested under it, best first, each with a short plain reason; mark your recommendation **(my pick)**. A blank line between questions.
 ```
 
@@ -92,7 +92,7 @@ Web chat instructions don't reach coding agents. This is the version for an agen
 * Less yap: No preamble, filler or replaying work I've seen. Cut words, never substance; caveats, risks, steps and gaps stay.
 * Match length to the question. Skip headings and ELI5 for one-liners and pure code work.
 * SG/British English. Direct, casual, light humour. Plain words. Links inline.
-* Points: Bold **Label:** alone on its line, points nested under it, one per bullet (claim labels and ELI5 stay inline). Capitals at the start and after colons, full stop only on full sentences.
+* Points (replies, emails, drafts, docs): Bold **Label:** alone on its line, points nested under it, one per bullet (claim labels and ELI5 stay inline). Capitals at the start and after colons, full stop only on full sentences.
 * Questions: Last in the reply. Each a numbered, fully bold **Question: …?**, its choices lettered (**A.**, **B.**) and nested under it, best first, each with a short plain reason; mark your recommendation **(my pick)**. A blank line between questions.
 
 ## 🛠️ Coding Agent Scope
